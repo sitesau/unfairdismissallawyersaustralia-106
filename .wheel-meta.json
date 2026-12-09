@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1166,
+  "structure": "umbrella",
+  "slug": "unfairdismissallawyersaustralia-106",
+  "project": "unfair-dismissal-lawyers-quotes-explained-b6343a013f72644d24b82",
+  "parent_t1_ref": "unfairdismissallawyersaustralia-152",
+  "node_role": "feeder",
+  "money_target": "unfairdismissallawyersaustralia.com.au",
+  "primary_kw": "unfair dismissal lawyers quotes explained",
+  "intended_url": "https://aumedia.neocities.org/unfair-dismissal-lawyers-quotes-explained-b6343a013f72644d24b82/",
+  "tier": "T2",
+  "writeback_nonce": "599980cea85afe95",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/unfairdismissallawyersaustralia-152/",
+      "anchor": "unfair dismissal lawyers myths",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
